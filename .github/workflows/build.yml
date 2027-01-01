@@ -20,7 +20,7 @@ jobs:
           apk add --no-cache \
             bash bison flex bc perl make patch \
             clang lld llvm llvm-dev \
-            openssl-dev pahole bpftool \
+            openssl-dev libelf-dev pahole bpftool \
             binutils gcc musl-dev libgcc \
             curl tar gzip xz git github-cli
 
